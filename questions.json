@@ -1,0 +1,430 @@
+{
+  "heading": "SE6_Mock_Test",
+  "topics": [
+    {
+      "heading": "Mock Test",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "A cyclist travels 2 kilometres every 5 minutes. Which of the following calculations gives the time in minutes for the cyclist to travel 12 kilometres?",
+          "options": [
+            { "text": "12 ÷ 10" },
+            { "text": "12 × 0.4" },
+            { "text": "12 ÷ 2.5" },
+            { "text": "12 × 2.5" },
+            { "text": "12 × 5" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 2,
+          "question": "Toby spins a numbered wheel to determine his game move.<br><img width='30%' src='./assests/images/1.png'><br> He first lands on a 2. Then he spins again.<br> Which of the following are true for the second spin?<ol><li>The chance of landing on a 2 is less than landing on an 8.</li><li>The chance of landing on a prime number is greater than landing on a composite number.</li><li>The chance of landing on an even number is greater than an odd number.</li></ol>",
+          "options": [
+            { "text": "Only Statement 3" },
+            { "text": "Only Statement 2" },
+            { "text": "Only Statement 1 and 3" },
+            { "text": "Only Statement 2 and 3" },
+            { "text": "All are correct" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 3,
+          "question": "How many whole numbers between 80 and 100 have a digit sum greater than 12?",
+          "options": [
+            { "text": "6" },
+            { "text": "11" },
+            { "text": "12" },
+            { "text": "16" },
+            { "text": "19" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 4,
+          "question": "Liam is tiling a rectangular path.<br><img width='50%' src='./assests/images/2.png'><br> He wants to cover it using a pattern of tiles shown below:<br><img width='35%' src='./assests/images/3.png'><br> Each white tile is a 10 cm by 10 cm square. Two white tiles placed side-by-side form exactly one grey tile in size. How many grey tiles will Liam need to completely cover the entire path?",
+          "options": [
+            { "text": "20" },
+            { "text": "40" },
+            { "text": "60" },
+            { "text": "80" },
+            { "text": "100" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 5,
+          "question": "Avi has taken 5 science tests and scored an average of 83% so far.<br> To reach a target average of 85%, what is the minimum score he must get in the 6th test?",
+          "options": [
+            { "text": "89%" },
+            { "text": "90%" },
+            { "text": "93%" },
+            { "text": "95%" },
+            { "text": "100%" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 6,
+          "question": "Sara wanted to add 70, but subtracted 70 by mistake. Her answer was 140. What should her answer have been?",
+          "options": [
+            { "text": "60" },
+            { "text": "70" },
+            { "text": "210" },
+            { "text": "280" },
+            { "text": "300" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 7,
+          "question": "Which of the following squares must be shaded so that the given figure will have symmetry along the diagonal lines?<br><img width='30%' src='./assests/images/4.png'><br>",
+          "options": [
+            { "text": "R and S" },
+            { "text": "P and Q" },
+            { "text": "P only" },
+            { "text": "Q only" },
+            { "text": "S only" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 8,
+          "question": "Mira starts 50 meters west of a café.<ul><li> She turns 90° to her left and walks 100 meters.</li><li> Then she turns right and walks 100 meters more.</li><li> Finally, she turns right again and walks 50 meters.</li></ul> What is to her right now?",
+          "options": [
+            { "text": "North" },
+            { "text": "South" },
+            { "text": "East" },
+            { "text": "South-East" },
+            { "text": "West" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "16 sheets of paper cover one square metre. One square metre of the paper weighs 80 grams. What is the weight of one sheet of paper?",
+          "options": [
+            { "text": "0.2 g" },
+            { "text": "2 g" },
+            { "text": "5 g" },
+            { "text": "20 g" },
+            { "text": "22 g" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 10,
+          "question": "In the arrowhead shown below the size of the marked angle is<br><img width='30%' src='./assests/images/5.png'><br>",
+          "options": [
+            { "text": "between a half turn and a three quarter turn" },
+            { "text": "between a quarter turn and a half turn" },
+            { "text": "less than a quarter turn" },
+            { "text": "more than a three quarter turn" },
+            { "text": "None of these" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": "The clock shows 3:00 PM.<br><img width='30%' src='./assests/images/6.png'><br> What will the angle, measured clockwise, from the hour hand to the minute hand be at 3:25 PM?",
+          "options": [
+            { "text": "47.5°" },
+            { "text": "50°" },
+            { "text": "52.5°" },
+            { "text": "55°" },
+            { "text": "60°" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": "Leah designs a small game board shaped like a square made up of 9 smaller squares arranged in a 3 × 3 grid (like a tic-tac-toe board). She tosses three coins, one at a time, onto the board so that each coin lands and stays on one of the 9 squares. She wants to know how many different ways the coins can land in a straight line regardless of the order of the throws.<br> The center square can be hit more than once.<br>Some examples of valid straight-line landings include:<br><img width='30%' src='./assests/images/7.png'><br> How many different ways can all three coins land in a straight line?",
+          "options": [
+            { "text": "5" },
+            { "text": "8" },
+            { "text": "9" },
+            { "text": "10" },
+            { "text": "more than 10" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 13,
+          "question": "A famous pop singer schedules a live concert in Brisbane, Australia, starting at 2:00 pm on a Friday (Brisbane follows Australian Eastern Standard Time).<br> The concert will be streamed live to fans in New York City, which is in a time zone 15 hours behind Brisbane.<br> What local time and day will fans in New York need to tune in to watch the concert live?",
+          "options": [
+            { "text": "5:00 am Saturday" },
+            { "text": "3:00 am Friday" },
+            { "text": "5:00 pm Thursday" },
+            { "text": "11:00 pm Thursday" },
+            { "text": "11:00 am Thursday" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 14,
+          "question": "Lina has some identical square tiles and identical equilateral triangle tiles.<br><img width='35%' src='./assests/images/8.png'><br> Each tile has equal side lengths and fits perfectly with the others along the edges.<br> She wants to use some or all of these tiles to build a 3D shape by joining the tiles edge-to-edge.<br> Which of the following shapes can Lina construct using these pieces?",
+          "options": [
+            { "text": "A cube" },
+            { "text": "A prism with a triangular base" },
+            { "text": "A prism with a square base" },
+            { "text": "A pyramid with a triangular base" },
+            { "text": "A pyramid with a square base" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 15,
+          "question": "Ravi has an old digital media player that can fast-forward through videos 20 times faster than normal playback speed.<br> He wants to skip through a full 4-hour-long documentary to find a specific scene.<br> How long will it take Ravi to fast-forward from the beginning to the end?",
+          "options": [
+            { "text": "5 minutes" },
+            { "text": "12 minutes" },
+            { "text": "20 minutes" },
+            { "text": "60 minutes" },
+            { "text": "80 minutes" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 16,
+          "question": "How many of the following nets can be folded to make an open box (open from 1 side only)?<br><img width='50%' src='./assests/images/9.png'><br>",
+          "options": [
+            { "text": "0" },
+            { "text": "1" },
+            { "text": "2" },
+            { "text": "3" },
+            { "text": "4" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 17,
+          "question": "A prepacked 2 kg bag of potatoes costs $3.90. When you buy loose potatoes, they cost $1.75 per kilogram.<br><img width='40%' src='./assests/images/10.png'><br> If you buy 8 kg of prepacked potatoes, how much more expensive is it than if you bought 8 kg of loose potatoes?",
+          "options": [
+            { "text": "$0.40" },
+            { "text": "$1.20" },
+            { "text": "$1.40" },
+            { "text": "$1.60" },
+            { "text": "$4.00" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 18,
+          "question": "Myra is stacking cubic blocks to make stairs. The blocks have edges 5 cm long.<br><img width='40%' src='./assests/images/11.png'><br> Starting with the stairs shown above, how many extra blocks would Lisa need to make the stairs 30 centimetres high?",
+          "options": [
+            { "text": "10" },
+            { "text": "22" },
+            { "text": "30" },
+            { "text": "36" },
+            { "text": "40" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 19,
+          "question": "Zara writes the letter W on a square piece of paper. She flips the paper over its right-hand edge so that the blank side faces her.<br><img width='40%' src='./assests/images/12.png'><br> Then she flips the paper over its bottom edge so that the side with the W faces her again. Which of the following does she now see?",
+          "options": [
+            { "image": "./assests/option/1.png" },
+            { "image": "./assests/option/2.png" },
+            { "image": "./assests/option/3.png" },
+            { "image": "./assests/option/4.png" },
+            { "text": "None of these" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 20,
+          "question": "Leo buys a jar of honey that weighs 440 grams when full. After using half the honey, he checks the weight of the jar again and finds it now weighs 300 grams.<br> He later uses up all the remaining honey.<br> What is the weight of the empty jar?",
+          "options": [
+            { "text": "120 g" },
+            { "text": "130 g" },
+            { "text": "140 g" },
+            { "text": "150 g" },
+            { "text": "160 g" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 21,
+          "question": "A gardener has a basket of flowering plants to arrange in three sections of her garden. She plants ½ of the plants in the first section. Of the plants that remain, she plants ¾ in the second section. She then has 6 plants left, which she places in the third section. How many flowering plants were originally in the basket?",
+          "options": [
+            { "text": "16" },
+            { "text": "28" },
+            { "text": "34" },
+            { "text": "48" },
+            { "text": "52" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 22,
+          "question": "A magician has a bag of discs: red, blue, and yellow.<br> He knows:<ul><li> The number of red and blue discs is equal.</li><li> There are twice as many blue discs as yellow discs.</li></ul> If one disc is drawn at random, what is the probability it’s blue?",
+          "options": [
+            { "text": "1⁄2" },
+            { "text": "1⁄3" },
+            { "text": "1⁄4" },
+            { "text": "6⁄9" },
+            { "text": "2⁄5" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 23,
+          "question": "A puzzle maker paints a cube near one of its corners.<br><img width='35%' src='./assests/images/13.png'><br> She wants to unfold the cube into a net that reflects how the paint wraps around the corner.<br><img width='45%' src='./assests/images/14.png'><br> Which of the following net options would work?",
+          "options": [
+            { "text": "Diagram 3 only" },
+            { "text": "Diagram 2 only" },
+            { "text": "Diagram 1 only" },
+            { "text": "Diagrams 1 and 2 only" },
+            { "text": "Diagrams 1 and 3 only" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 24,
+          "question": "A coffee shop has torn prices on their blackboard.<br> Here’s what customers report:<ul><li> A latte and a muffin cost $6.00</li><li> A tea and a muffin cost $3.75</li><li> A latte, tea, and muffin together cost $8.50</li></ul> How much do a latte and tea cost together?",
+          "options": [
+            { "text": "$2.25" },
+            { "text": "$4.75" },
+            { "text": "$7.75" },
+            { "text": "$7.25" },
+            { "text": "$9.75" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 25,
+          "question": "Cleo is designing a four-sided park layout. The layout has:<ul><li> No sides that run parallel</li<li> Two edges measuring 5 cm and the other two measuring 8 cm</li><li> One corner that is a perfect right angle</li></ul> How many lines of symmetry does Cleo’s park layout have?",
+          "options": [
+            { "text": "4" },
+            { "text": "3" },
+            { "text": "2" },
+            { "text": "1" },
+            { "text": "0" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 26,
+          "question": "A square chocolate bar measures 30 cm on each side. Zara cuts it vertically through the centre and slides the two halves to form a rectangle. What is the difference in perimeter between the original square and the new rectangular shape?",
+          "options": [
+            { "text": "0 cm" },
+            { "text": "30 cm" },
+            { "text": "40 cm" },
+            { "text": "60 cm" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 27,
+          "question": "Zain constructs a large cube from 64 small blocks. Then he carefully carves out small sections.<br><img width='30%' src='./assests/images/15.png'><br> After completing the carving, each face appears with a square hole in the middle as shown below:<br><img width='30%' src='./assests/images/16.png'><br> How many blocks are left in Zain's cube now?",
+          "options": [
+            { "text": "16" },
+            { "text": "30" },
+            { "text": "32" },
+            { "text": "40" },
+            { "text": "72" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 28,
+          "question": "Maya is designing a path for her doll made of rectangular cardboard. The layout has various segments.<br><img width='40%' src='./assests/images/17.png'><br> What is the total perimeter of the path?",
+          "options": [
+            { "text": "44 cm" },
+            { "text": "52 cm" },
+            { "text": "60 cm" },
+            { "text": "68 cm" },
+            { "text": "70 cm" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 29,
+          "question": "Aadi and Veer play 8 rounds of this spinning game. The one who spins the higher number wins in one round.<br><img width='30%' src='./assests/images/18.png'><ul><li>Aadi spins two 1s, three 2s and three 3s.</li><li> Veer spins two 1s, five 2s and one 3.</li></ul> If there are no draws then how many games did Aadi win?",
+          "options": [
+            { "text": "1" },
+            { "text": "2" },
+            { "text": "3" },
+            { "text": "4" },
+            { "text": "5" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 30,
+          "question": "Rohan writes a two-digit number on his board. When he divides that number by the product of its digits, the quotient is 2 and the remainder is 1. What is the unit digit of Rohan’s number?",
+          "options": [
+            { "text": "1" },
+            { "text": "2" },
+            { "text": "5" },
+            { "text": "7" },
+            { "text": "9" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 31,
+          "question": "Three emergency warning lights blink at regular intervals:<ul><li> Red every 2 minutes</li><li> Green every 3 minutes</li><li> Blue every 5 minutes.</li></ul> They all blink together at 7:00 am. How many times in a day between 7:01 am and 9:59 am do green and blue blink together without red blinking?",
+          "options": [
+            { "text": "4" },
+            { "text": "6" },
+            { "text": "8" },
+            { "text": "10" },
+            { "text": "12" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 32,
+          "question": "A nature reserve consists of hilly areas, forests, and regions that have both.<ul><li> Total area = 164 km²</li><li> Hilly terrain = 132 km²</li><li> Forested region = 80 km²</li></ul> How much of the land has both hills and forest?",
+          "options": [
+            { "text": "24 km²" },
+            { "text": "32 km²" },
+            { "text": "44 km²" },
+            { "text": "48 km²" },
+            { "text": "56 km²" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 33,
+          "question": "Leo has an equal number of $1 and $3 gaming tokens. Together, their total value is $56.<ul><li> Each $1 token weighs 9 g.</li><li> Each $3 token weighs 7 g.</li></ul> What is the total weight of all his tokens?",
+          "options": [
+            { "text": "224 g" },
+            { "text": "288 g" },
+            { "text": "414 g" },
+            { "text": "432 g" },
+            { "text": "576 g" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 34,
+          "question": "A tour brochure listed two landmarks as being 23 km 8 m apart, but the actual distance is only 8 km 23 m.<br> How much longer is the incorrect distance than the real one?",
+          "options": [
+            { "text": "14 km 985 m" },
+            { "text": "14 km 85 m" },
+            { "text": "15 km 15 m" },
+            { "text": "15 km 85 m" },
+            { "text": "15 km 985 m" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 35,
+          "question": "At 7:05 am, Aria’s smartwatch glitched and started running twice as fast as a normal clock. She noticed the issue at 3:25 pm on the same day.<br> What time did her smartwatch display when she checked it at 3:25 pm?",
+          "options": [
+            { "text": "9:30 pm" },
+            { "text": "10:45 pm" },
+            { "text": "11:30 pm" },
+            { "text": "11:40 pm" },
+            { "text": "11:45 pm" }
+          ],
+          "answer": 4
+        }
+      ]
+      
+    }
+  ]
+}
